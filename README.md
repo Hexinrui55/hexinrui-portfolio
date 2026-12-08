@@ -22,7 +22,7 @@
 
 https://hexinrui55.github.io/11.6AIceping/
 
-### 02. AI 减肥大师
+### 02. AI 减肥神器
 
 **项目方向：** AI健康管理 / 饮食记录 / AI教练
 
